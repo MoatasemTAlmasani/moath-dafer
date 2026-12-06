@@ -7,11 +7,17 @@
 <meta content="#050E15" name="theme-color"/>
 <meta content="website" property="og:type"/>
    
-<meta property="og:title" content="معاذ ظافر - مهندس فني شبكات">
-<meta property="og:url" content="https://moath-dafer.com/">
-<meta property="og:image" content="https://moath-dafer.com/assets/profile.jpg">
+<meta property="og:title" content="معاذ ظافر - فني شبكات">
+<meta property="og:site_name" content="معاذ ظافر">
+<meta property="og:url" content="https://moath-dafer.vercel.app/">
+<meta property="og:image" content="https://moath-dafer.vercel.app/assets/profile.jpg">
+<meta property="og:image:secure_url" content="https://moath-dafer.vercel.app/assets/profile.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:alt" content="معاذ ظافر - فني شبكات">
+<meta property="og:description" content="فني شبكات — كابلات مهيكلة وبنية تحتية للشبكات، صنعاء.">
 <meta name="twitter:card" content="summary">
-<meta content="Moath Afeef Dafer — Network Technical Engineer. 13+ years in structured cabling (cat7e/Cat6/Cat6A, fiber), racks and network devices." property="og:description"/>
+<meta name="twitter:title" content="معاذ ظافر - فني شبكات">
+<meta name="twitter:image" content="https://moath-dafer.vercel.app/assets/profile.jpg">
 <meta content="ar_AR" property="og:locale"/>
 <link href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 44'%3E%3Cpath d='M20 2.5 34.5 9.4v12.9c0 9.6-6.6 15.6-14.5 18.7C12.1 37.9 5.5 31.9 5.5 22.3V9.4Z' fill='%23050E15' stroke='%233FD8CE' stroke-width='2'/%3E%3Ccircle cx='20' cy='21.4' r='4' fill='%233FD8CE'/%3E%3C/svg%3E" rel="icon" type="image/svg+xml"/>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Moath Afeef Mohammed Dafer", "jobTitle": "Network Technical Engineer", "image": "assets/profile.jpg", "email": "mailto:moathdafer2@gmail.com", "telephone": "+967775200027", "address": {"@type": "PostalAddress", "addressLocality": "Sana'a", "addressCountry": "YE"}, "worksFor": {"@type": "Organization", "name": "Yemen Kuwait Bank"}}</script>
@@ -863,8 +869,8 @@ h1{font-size:clamp(2.15rem,11vw,3rem)}
 .topo{max-height:none;overflow:visible}
 @media(min-width:981px){.hero{grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr)}.topo text{font-size:12.5px}}
 @media(max-width:640px){
-.topo text{font-size:19px;transform:translateY(8px)}
-.topo .n-ring{r:24px}.topo .n-glow{r:30px}.topo .n-dot{r:4px}
+.topo text{font-size:15px;transform:translateY(6px)}
+.topo .n-ring{r:21px}.topo .n-glow{r:28px}.topo .n-dot{r:3.6px}
 .stage{margin-inline:-10px;padding:6px}}
 </style>
 <style>
@@ -1023,6 +1029,9 @@ html[dir="ltr"] .impact-n{text-align:left}
 .sim-actions button:not(:disabled):hover{transform:translateY(-1px)}
 .sim-count{font:500 .76rem/1 "IBM Plex Mono",monospace;color:var(--ink-3);direction:ltr}
 @media (max-width:640px){.sim-out{min-height:200px;font-size:.72rem;padding:14px}.sim-actions{flex-direction:column-reverse;align-items:stretch}.sim-actions .btns{justify-content:stretch}.sim-actions button{flex:1}.sim-count{text-align:center}}
+
+/* إصلاح: على الجوال عمود واحد (كان عمودان فيظهر المخطط بنصف العرض) */
+@media (max-width:980px){.hero{grid-template-columns:minmax(0,1fr);gap:28px}}
 </style></head>
 <body>
 <a class="skip-link" data-ar="تخطي إلى المحتوى" data-en="Skip to content" href="#intro">تخطي إلى المحتوى</a>
@@ -1624,7 +1633,7 @@ descAr:"الخزانة الرئيسية في غرفة الاتصالات بكا�
 descAr:"لوحات توزيع مرقّمة (Cat6/Cat6A) مع ربط المنافذ", descEn:"Labeled Cat6/Cat6A patch panels with port mapping"},
 {x:405,y:392, ar:"لوحة الألياف", en:"Fiber Panel", t:"srv",
 descAr:"إنهاء الألياف الضوئية وربطها بالمحوّلات", descEn:"Fiber termination and connection to the switches"},
-{x:552,y:392, ar:"نقاط الوصول اللاسلكية", en:"Wireless APs", t:"srv",
+{x:552,y:392, ar:"نقاط الوصول", en:"Wireless APs", t:"srv",
 descAr:"تركيب وتهيئة نقاط الوصول لتغطية المكاتب", descEn:"Installing and configuring access points for office coverage"},
 {x:235,y:508, ar:"محوّل الطابق", en:"Floor Switch", t:"core",
 descAr:"يجمع وصلات الطابق ويرفعها إلى المحوّل الأساسي", descEn:"Aggregates floor links up to the core switch"},
